@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+
+html, body{
+    height: 100%;
+}
+
+body{
+    /* display: flex;
+    flex-direction: column; */
+    height: 100vh;
+    background-color: #f0ebf8;
+}
+
+h1, h2, h3, h4, h5{
+    color: #333;
+}
+
+.container{
+    width: 100%;
+}
+.header{
+    height: 10vh;
+    background-color: #673ab7;
+    box-shadow: 0 20px 10px 2px rgba(0, 0 , 0, 0.1);
+}
+
+.main{
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border-top: 5px solid black; */
+    /* border-bottom: 5px solid black; */
+}
+
+.form-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* padding-top: 0.0625rem;
+    padding-bottom: 0.0625rem; */
+    background-color: #fdfdfd;
+    width: 30%;
+    box-shadow: 0 20px 10px 2px rgba(0, 0 , 0, 0.1);
+}
+
+.form-header{
+    margin-top: 1.25rem;
+    margin-bottom: 1.5625rem;
+    /* text-align: center; */
+}
+
+.form-body{
+    width: 100%;
+    /* display: flex; */
+    /* flex-direction: column; */
+}
+
+.box-input {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1.25rem;
+}
+
+.box-input label{
+    width: 100%;
+    max-width: 18.45rem;
+    font-size: large;
+    font-weight: bold;
+    color: #444;
+}
+
+.box-input input {
+    width: 100%;
+    max-width: 18.75rem;
+    border-radius: 0.3125rem;
+    border: 1px solid #aaa;
+    padding: 0.8125rem 1.25rem;
+}
+
+.box-input input:focus{
+    outline: none;
+    box-shadow: 0 0 10px 2px rgba(0, 0 , 0, 0.2);
+}
+
+
+.btn-submit{
+    width: 20%;
+    height: 3.125rem;
+    display: block;
+    cursor: pointer;
+    border: 0.0625rem solid #333;
+    border-radius: 0.625rem;
+    margin: 0 auto 1.25rem;
+    transition: 0.1s;
+}
+
+input[type="submit"].btn-submit:hover{
+    font-size: 0.7rem;
+    background-color: #f4f7f8;
+    border: 0.1875rem solid #333;
+}
+
+.bottom-bar{
+    height: 10vh;
+    background-color: #673ab7;
+}
+.require-field{
+    color:#ff0000
+}
+
+.error-delete{
+    display: none;
+    /* display: flex; */
+    justify-content: center;
+    width: 100%;
+    padding-bottom: 2rem;
+}
+
+.error-style{
+    /* display: inline; */
+    /* width: 35%; */
+    padding: 1rem 4rem;
+    text-align: center;
+    background-color: rgb(221, 10, 52);
+    border: 0.0625rem solid #333;
+    border-radius: 0.3125rem;
+    box-shadow: 0 0 5px 2px rgba(63, 61, 61, 0.2);
+}

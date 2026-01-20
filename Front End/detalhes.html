@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/detalhes.css">
+    <script src="js/detalhes.js" defer></script>
+    <script src="js/deletar.js" defer></script>
+    <title>Detalhes</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+        </div>
+        <div class="main">
+            <div class="main-author">
+                <div class="header-author">
+                    <h3>Detalhes Autor</h3>
+                </div>
+                <div class="content-author">
+                    <div class="author-img">
+                        <div class="img"></div>
+                    </div>
+                    <div class="author-information">
+                        <p id="name-author"></p>
+                        <div class="box-information">
+                            <p class="information-label">Nacionalidade:</p> <p id="nationality-author"></p>
+                        </div>
+                        <div class="box-information">
+                            <p class="information-label" >Data de Nascimento:</p><p id="date-birth"></p>
+                        </div>
+                        <!-- <div class="box-information">
+                            <p class="information-label" >Data de Cadastro: </p><p id="registration-date"></p>
+                        </div> -->
+                    </div>
+                    
+                </div>
+            
+                <div class="action">
+                    <button id="update" class="btn-update">Atualizar</button>
+                    <button id="delete" class="btn-delete">Deletar</button>
+                </div>
+                <div id="error" class="error-delete">
+                    <p id="error-message" class="error-style"></p>
+                </div>
+                <div class="footer-author"></div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

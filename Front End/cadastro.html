@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Autor</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+    <script src="js/cadastro.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+        </div>
+        <div class="main">
+            <div class="form-container">
+                <div class="form-header">
+                    <h3>Cadastro autor</h3>
+                </div>
+                <div class="form-body">
+                    <form id="formAutor" action="">
+                        <div class="box-input">
+                            <label for="nome">Nome<span class="require-field">*</span></label>
+                            <input 
+                                type="text" 
+                                name="nome" 
+                                id="nome" 
+                                placeholder="Nome do autor"
+                                minlength="1"
+                                maxlength="100"
+                                required
+                            >
+                        </div>
+
+                        <div class="box-input">
+                            <label for="nacionalidade">Nacionalidade<span class="require-field">*</span></label>
+                            <input 
+                                type="text" 
+                                name="nacionalidade" 
+                                id="nacionalidade" 
+                                placeholder="Nacionalidade do autor"
+                                minlength="1"
+                                maxlength="50"
+                                required
+                            >
+                        </div>
+
+                        <div class="box-input">
+                            <label for="dataNascimento">Data de nascimento<span class="require-field">*</span></label>
+                            <input 
+                                type="date" 
+                                name="dataNascimento" 
+                                id="dataNascimento" 
+                                required
+                            >
+                        </div>
+
+                        <input type="submit" value="Enviar" class="btn-submit">
+
+                    </form>
+                </div>
+
+                <div id="error" class="error-delete">
+                    <p id="error-message" class="error-style"></p>
+                </div>
+                
+            </div>
+        </div>
+        <footer class="bottom-bar">     
+        </footer>
+    </div>
+</body>
+</html>

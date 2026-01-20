@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de autores</title>
+    <link rel="stylesheet" href="css/listar.css">
+    <script src="js/listar.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+    
+        <div class="header">
+
+        </div>
+
+        <div class="main">
+
+            <div class="form-container">
+                 <div class="form-header">
+                    <h2>Lista de Autores</h2>
+                </div>
+
+                <div class="form">
+                    <form id="form-search" action="">
+                        <div class="form-body">
+                            <div class="box-input">
+                                <label for="nome">Nome:</label>
+                                <input type="text" name="nome" id="nome" minlength="2" maxlength="50" placeholder="Nome">
+
+                            </div>
+
+                            <div class="box-input">
+                                <label for="nacionalidade">Nacionalidade:</label>
+                                <input type="text" name="nacionalidade" id="nacionalidade" minlength="2" maxlength="50" placeholder="Nacionalidade">
+                            </div>
+
+                            <div class="submit">
+                                <input class="btn-submit" type="submit" value="Pesquisar">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="table">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Nacionalidade</th>
+                            <th>Data de nascimento</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-autores" class="corpo-tabela"></tbody>
+                </table>
+             </div>
+
+        </div>
+
+        
+
+        <div class="footer">
+
+        </div>
+    
+
+    </div>
+
+</body>
+</html>
